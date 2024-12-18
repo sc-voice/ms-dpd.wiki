@@ -20,18 +20,35 @@ However, in other cases meanings can shift subtly as we break down words. And th
 | saññā-nirodha | perceiving; regarding (as); with perception ... 
 |  | ending (of); cessation (of); termination (of); finishing (of)...
 
-To preserve meaning of long words, MS-DPD hyphenation is _not_ exhaustive. Hyphenation stops when the hyphenated parts are each:
+Splitting words too much leads to a dilution of meaning (is it an "obstacle to perception" or "cessation of perception"?).
+And since meaning is so important in a dictionary, we should preserve meaning by being very conservative about hyphenation.
+For this reason, MS-DPD hyphenation is _not_ exhaustive.
+MS-DPD hyphenation stops when the hyphenated parts are each:
 
 * in the MS-DPD Early Buddhist Text (EBT) dictionary
 * at or below `maxLength` 
 * at or above `minLength`
 
-MS-DPD hyphenation maximizes fidelity of meaning at the expense of typographic aesthetics.
+MS-DPD prioritizes the meaning of a word over typographic aesthetics.
+
+### API: hyphenate(word, opts)
 
 ```
 let dict = await Dictionary.create();
 let parts = dict.hyphenate(word, opts);
+```
 
-* **maxLength** the maximum length of a hyphenated component (17)
-* **minLength** the minimum word length of hyphenated component (5)
-* **splitFactor** the position at which the word to be hyphenated is first split (0.5)
+| parameter | default | description
+| :---- | :---- | :----
+| maxLength | 17 | the preferred maximum length of a hyphenated component
+| minLength | 5 | the minimum word length of a hyphenated component
+| splitFactor | 0.5 | the position at which the word to be hyphenated is first split
+
+Example:
+
+```
+let opts = { maxLength:17, minLength:5, splitFactor:0.5 };
+let word = "attahitaparahitaubhayahitasabbalokahitameva";
+dict.hyphenate(word, opts);
+// [ attahita, parahita, ubhayahita, sabbalokahitameva ]
+```

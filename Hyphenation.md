@@ -8,7 +8,7 @@ For readability, we need to hyphenate.
 > attahita-parahita-ubhayahita-sabbalokahitameva
 
 ### Hyphenation and Meaning
-Sometimes a word is just the sum of its parts. "VolksWagen" is literally "Volk+Wagen" or _people's car_.
+Sometimes a word is just the sum of its parts. "Birthday" is literally "birth+day".
 
 However, in other cases meanings can shift subtly as we break down words. And this meaning shift can also be compounded by ambiguous composition. For example, the word _saññānirodha_ could naively be split in several ways:
 

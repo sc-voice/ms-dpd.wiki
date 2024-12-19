@@ -29,7 +29,22 @@ MS-DPD hyphenation stops when the hyphenated parts are each:
 * at or below `maxLength` 
 * at or above `minLength`
 
-MS-DPD prioritizes the meaning of a word over typographic aesthetics.
+### MS-DPD and DPD Hyphenation
+
+MS-DPD hyphenation is simplistic and differs from DPD hyphenation, 
+which relies heavily on sandhi rules and careful interpretation across the larger corpus of Pali literature.
+In contrast, MS-DPD relies less on the ambiguity of sandhi rules and restricts itself to the much smaller Mahāsańghīti EBT corpus.
+Also, the typographic constraints of MS-DPD are looser (i.e., "hyphenations should fit on a mobile phone screen and be found in the dictionary") than those used by the DPD.
+These design criteria result in a hyphenation strategy that is coarser than DPD.
+For example, we have:
+
+> **DPD**: vijjā-vimutti-phala-sacchi-kiriyāya (finer)
+> **MS-DPD**: vijjāvimutti-phala-sacchikiriyāya (coarser)
+
+Indeed, sometimes MS-DPD gives up entirely because it currently does not use sandhi rules:
+
+> **DPD**: pariyāya-bhatta-bhojanānuyogamanuyuttā  (āy => a-ay)
+> **MS-DPD**: pariyāyabhattabhojanānuyogamanuyuttā (āy => ?)
 
 ### API: hyphenate(word, opts)
 

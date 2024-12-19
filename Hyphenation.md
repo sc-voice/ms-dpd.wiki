@@ -74,3 +74,5 @@ let word = "attahitaparahitaubhayahitasabbalokahitameva";
 dict.hyphenate(word, opts);
 // [ attahita, parahita, ubhayahita, sabbalokahitameva ]
 ```
+
+This API is extensible and future versions of MS-DPD may include a sandhi hyphenation strategy.

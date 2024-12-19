@@ -57,7 +57,7 @@ MS-DPD stops hyphenating as soon as a dictionary entry is found unless the hyphe
 
 DPD hyphenation also uses sandhi rules to find hyphenation candidates.
 However, MS-DPD hyphenation currently does not use sandhi rules.
-Indeed, sometimes MS-DPD gives up entirely:
+Indeed, sometimes MS-DPD gives up entirely. There is clearly room for improvement:
 
 | app | hyphenation
 | :---- | :----

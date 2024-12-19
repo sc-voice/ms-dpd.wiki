@@ -64,6 +64,7 @@ let parts = dict.hyphenate(word, opts);
 | maxLength | 17 | the preferred maximum length of a hyphenated component
 | minLength | 5 | the minimum word length of a hyphenated component
 | splitFactor | 0.5 | the position at which the word to be hyphenated is first split
+| strategy | plain | hyphenation strategy (plain, ~~sandhi~~)
 
 Example:
 

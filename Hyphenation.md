@@ -1,5 +1,5 @@
 ### Hyphenation
-Lamentably, although our modern view now encompasses the world and beyond, our actual viewpoint has shrunk to fit rather claustrophobically in the palm of our hand. And if we wish to read while traveling, we must rely on our mobile phones. For English with its small words, a phone works fine.  However for languages such as Pali that rely on composite words, the readability of text suffers on a phone. 
+Lamentably, although our modern view now encompasses the world and beyond, our actual viewpoint has shrunk to fit rather claustrophobically in the palm of our hand. And if we wish to read while traveling, we often must rely on that tiny thing in our hand, our mobile phone. For English with its small words, a phone works fine.  However for languages such as Pali that rely on composite words, the readability of text suffers on a phone. 
 
 <img src="https://raw.githubusercontent.com/sc-voice/ms-dpd/refs/heads/main/public/img/attahitaparahitaubhayahitasabbalokahitameva.png">
 

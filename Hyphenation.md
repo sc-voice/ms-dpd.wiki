@@ -38,15 +38,21 @@ Also, the typographic constraints of MS-DPD are looser (i.e., "hyphenations shou
 These design criteria result in a hyphenation strategy that is coarser than DPD.
 For example, we have:
 
-> **DPD**: vijjā-vimutti-phala-sacchi-kiriyāya (finer)
-> **MS-DPD**: vijjāvimutti-phala-sacchikiriyāya (coarser)
+| app | hyphenation
+| :---- | :----
+| DPD | vijjā-vimutti-phala-sacchi-kiriyāya (finer)
+| MS-DPD | vijjāvimutti-phala-sacchikiriyāya (coarser)
 
 Indeed, sometimes MS-DPD gives up entirely because it currently does not use sandhi rules:
 
-> **DPD**: pariyāya-bhatta-bhojanānuyogamanuyuttā  (āy => a-ay)
-> **MS-DPD**: pariyāyabhattabhojanānuyogamanuyuttā (āy => ?)
+| app | hyphenation
+| :---- | :----
+| DPD | pariyāya-bhatta-bhojanānuyogamanuyuttā  (āy => a-ay)
+| MS-DPD | pariyāyabhattabhojanānuyogamanuyuttā (āy => ?)
 
 ### API: hyphenate(word, opts)
+MS-DPD hyphenation is provided by the Dictionary class.
+It has several options.
 
 ```
 let dict = await Dictionary.create();

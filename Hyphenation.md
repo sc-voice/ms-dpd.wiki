@@ -71,6 +71,15 @@ Hyphenating with dictionary rigor can introduce other differences:
 | DPD | vivekaja-pītisukha-sukhumasacca-saññīyeva (saññīyeva not in dictionary?)
 | MS-DPD | vivekaja-pītisukha-sukhuma-saccasaññīyeva (saccasaññīyeva in dictionary) 
 
+Hyphenation will also fail if there are no dictionary entries (i.e., (bhesajja-)parikkhārahetu?):
+
+| app | hyphenation
+| :---- | :----
+| DPD | cīvara-piṇḍapāta-senāsana-gilānappaccaya-bhesajja-parikkhāra-hetu
+| MS-DPD | cīvara-piṇḍapāta-senāsana-gilānappaccayabhesajjaparikkhārahetu
+
+Fortunately, as dictionary support increases, hyphenation with dictionary rigor will benefit as well.
+
 ### API: hyphenate(word, opts)
 MS-DPD hyphenation is provided by the Dictionary class.
 It has several options.

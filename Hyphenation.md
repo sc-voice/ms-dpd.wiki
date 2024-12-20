@@ -53,7 +53,7 @@ MS-DPD stops hyphenating as soon as a dictionary entry is found unless the hyphe
 | app | hyphenation
 | :---- | :----
 | DPD | vijjā-vimutti-phala-sacchi-kiriyāya (finer)
-| MS-DPD | vijjāvimutti-phala-sacchikiriyāya (coarser)
+| MS-DPD | vijjāvimutti-phala-**sacchikiriyāya** (coarser)
 
 DPD hyphenation also uses sandhi rules to find hyphenation candidates.
 However, MS-DPD hyphenation currently does not use sandhi rules.
@@ -62,21 +62,21 @@ Indeed, sometimes MS-DPD gives up entirely. There is clearly room for improvemen
 | app | hyphenation
 | :---- | :----
 | DPD | pariyāya-bhatta-bhojanānuyogamanuyuttā  (āy => a-ay)
-| MS-DPD | pariyāyabhattabhojanānuyogamanuyuttā (āy => ?)
+| MS-DPD | **pariyāyabhattabhojanānuyogamanuyuttā** (āy => ?)
 
 Hyphenating with dictionary rigor can introduce other differences:
 
 | app | hyphenation
 | :---- | :----
-| DPD | vivekaja-pītisukha-sukhumasacca-saññīyeva (saññīyeva not in dictionary?)
+| DPD | vivekaja-pītisukha-sukhumasacca-**saññīyeva** (saññīyeva not in dictionary?)
 | MS-DPD | vivekaja-pītisukha-sukhuma-saccasaññīyeva (saccasaññīyeva in dictionary) 
 
-Hyphenation will also fail if there are no dictionary entries (i.e., (bhesajja-)parikkhārahetu?):
+Hyphenation will also fail if there are no dictionary entries (i.e., bhesajja-parikkhārahetu?):
 
 | app | hyphenation
 | :---- | :----
 | DPD | cīvara-piṇḍapāta-senāsana-gilānappaccaya-bhesajja-parikkhāra-hetu
-| MS-DPD | cīvara-piṇḍapāta-senāsana-gilānappaccayabhesajjaparikkhārahetu
+| MS-DPD | cīvara-piṇḍapāta-senāsana-**gilānappaccayabhesajjaparikkhārahetu**
 
 Fortunately, as dictionary support increases, hyphenation with dictionary rigor will benefit as well.
 

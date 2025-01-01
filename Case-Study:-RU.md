@@ -115,4 +115,21 @@ character; quality; nature|||
 ```
 
 ### Importing RU for MS-DPD
+Importing RU for the MS-DPD is straightforward and could be incorporated into am NS-DPD script to be executed with each DPD updated.
+Since MS-DPD relies on the SQLite database published with each update, the script would need to use the following SQL to get the all the RU definitions:
+
+```
+ select id, ru_meaning meaning_1, ru_meaning_raw meaning_2, ru_meaning_lit meaning_lit from russian
+```
+
+The output of this SQL command could be processed by [sql-dpd.mjs](https://github.com/sc-voice/ms-dpd/blob/main/scripts/js/sql-dpd.mjs) ot generate the RU MS-DPD translation files in the manner that the [EN MS-DPD definitions](https://github.com/sc-voice/ms-dpd/blob/main/dpd/en/definition-en.mjs) file is currently created.
+
+### Synchronizing DPD EN/RU definitions
+SQL databases generally do not track changes to individual rows although SQL Lite does provide support for audit tables and triggers.
+The triggers would be on `dpd-headwords` and the trigger handlers could monitor changes to `meaning_1, meaning_2, meaning_lit` fields.
+This simple design could support the DPD translations included within DPD itself by maintaining a log of EN deletions, updates and additions.
+Individual translators could then consult the audit logs as a guide to keeping their own DPD language tables synchronized with the main `dpd_headword` table.
+
+
+
 

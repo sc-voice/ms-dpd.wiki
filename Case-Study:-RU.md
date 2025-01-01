@@ -13,7 +13,7 @@ This document addresses change management and translation issues related to one 
 * How do we get RU DPD definitions into MS-DPD?
 * How do we update RU DPD when EN DPD definitions are updated or added?
 * How do we update RU MS-DPD when EN DPD definitions are updated or added?
-* What about Early Buddhist Texts (EBT) considerations?
+
 
 ### Background
 Following is a brief summary of knowledge may help the reader.
@@ -129,6 +129,9 @@ SQL databases generally do not track changes to individual rows although SQL Lit
 The triggers would be on `dpd-headwords` and the trigger handlers could monitor changes to `meaning_1, meaning_2, meaning_lit` fields.
 This simple design could support the DPD translations included within DPD itself by maintaining a log of EN deletions, updates and additions.
 Individual translators could then consult the audit logs as a guide to keeping their own DPD language tables synchronized with the main `dpd_headword` table.
+
+### Synchronizing MS-DPD EN/RU definitions
+If the DPD RU is always synchronized with DPD EN, then the process for MS-DPD RU updates is quite simple: overwrite the MS-DPD RU definitions with their updated versions.
 
 
 

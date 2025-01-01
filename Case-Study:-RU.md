@@ -9,13 +9,52 @@ However, the DPD is itself also multilingual and provides data tables for other 
 
 This document addresses change management and translation issues related to one of those languages that may affect DPD or MS-DPD:
 
+* What background knowledge do we need for this document?
 * How do we get RU DPD definitions into MS-DPD?
 * How do we update RU DPD when EN DPD definitions are updated or added?
 * How do we update RU MS-DPD when EN DPD definitions are updated or added?
+* What about Early Buddhist Texts (EBT) considerations?
 
-### DPD Database
+### Background
+A brief summary of knowledge may help the reader.
+
+#### Early Buddhist Texts (EBT)
+SuttaCentral.net bases its aligned translations on the Early Buddhist Texts found in the Mahāsańghīti.
+The term "aligned" refers to the process of aligning Pali documents to "segment identifiers" for 
+translatable semantic units of text. 
+For example, we have the segment identifier "mn8:1.1", which aligns all translations across multiple languages:
+
+```
+scid: mn8:1.1
+ pli: Evaṁ me sutaṁ—
+ ref: So habe ich es gehört: 
+ en: So I have heard. 
+```
+
+#### SC-Voice.net
+SC-Voice.net is a website that lets users read and hear suttas such as 
+
+> [mn8:1.1](https://www.sc-voice.net/#/sutta/mn8:1.1/en/sujato) <i>Evaṁ me sutaṁ—</i>  
+> [mn8:1.1](https://www.sc-voice.net/#/sutta/mn8:1.1/en/sujato) So I have heard.   
+
+Although originally developed for the sight-impaired, 
+SC-Voice.net has become useful to the normally sighted as well,
+who find benefit in listening to the suttas in the manner
+with which they were originally spoken.
+
+SC-Voice.net is multilingual and aligned, but others have benefited
+from using SC-Voice.net technology for particular languages:
+
+* (DE) https://dhammaregen.net
+* (FR) https://fr.sc-voice.net 
+* (ES, PT websites planned)
+
+#### MS-DPD
+MS-DPD is a Javascript library developed for hosting DPD and its translations within SC-Voice.net.
+ 
+#### DPD Database
 MS-DPD uses the DPD SQLite database as the exclusive source for DPD information.
-The tables currently used comprise:
+The tables currently used by MS-DPD comprise:
 
 * lookup
 * dpd_headwords
@@ -58,4 +97,6 @@ From DeepL, we have the round-trip translation of RU &rArr; EN (note the subtle 
 ```
 character; quality; nature|||
 ```
+
+### Importing RU for MS-DPD
 

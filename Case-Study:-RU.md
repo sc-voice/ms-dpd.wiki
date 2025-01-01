@@ -61,12 +61,12 @@ MS-DPD does not include the full DPD and is designed for web use as a library:
 MS-DPD language specific data for each language is dynamically imported on demand and is about 3-4MB.
 MS-DPD is available in npm as multiple packages:
 
-* @sc-voice/ms-dpd@2.46.0 
-* @sc-voice/ms-dpd-de@2.46.0 
-* @sc-voice/ms-dpd-en@2.46.0
-* @sc-voice/ms-dpd-es@2.46.0
-* @sc-voice/ms-dpd-fr@2.46.0 
-* @sc-voice/ms-dpd-pt@2.46.0
+* @sc-voice/ms-dpd@2.46.0 (Pali lookup and general code)
+* @sc-voice/ms-dpd-de@2.46.0 (language specific library)
+* @sc-voice/ms-dpd-en@2.46.0 (language specific library)
+* @sc-voice/ms-dpd-es@2.46.0 (language specific library)
+* @sc-voice/ms-dpd-fr@2.46.0 (language specific library)
+* @sc-voice/ms-dpd-pt@2.46.0 (language specific library)
 
 #### DPD Database
 MS-DPD uses the DPD SQLite database as the exclusive source for DPD information.

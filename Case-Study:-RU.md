@@ -43,7 +43,7 @@ who find benefit in listening to the suttas in the manner
 with which they were originally spoken.
 
 SC-Voice.net is multilingual and aligned, but others have benefited
-from using SC-Voice.net technology for particular languages:
+from using SC-Voice.net technology dedicated to particular languages:
 
 * (DE) https://dhammaregen.net
 * (FR) https://fr.sc-voice.net 

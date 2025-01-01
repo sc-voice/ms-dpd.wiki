@@ -7,7 +7,7 @@ Indeed, the EN DPD definitions are the basis for other MS-DPD languages whose tr
 
 However, the DPD is itself also multilingual and provides data tables for other languages (Russian, Sinhala).
 
-This document addresses change management and translation issues related to one of those languages that may affect DPD or MS-DPD:
+This document addresses change management and translation issues related to one of those languages (i.e., Russian) that may affect DPD or MS-DPD:
 
 * What background knowledge do we need for this document?
 * How do we get RU DPD definitions into MS-DPD?
@@ -16,11 +16,11 @@ This document addresses change management and translation issues related to one 
 * What about Early Buddhist Texts (EBT) considerations?
 
 ### Background
-A brief summary of knowledge may help the reader.
+Following is a brief summary of knowledge may help the reader.
 
 #### Early Buddhist Texts (EBT)
-SuttaCentral.net bases its aligned translations on the Early Buddhist Texts found in the Mahāsańghīti.
-The term "aligned" refers to the process of aligning Pali documents to "segment identifiers" for 
+SuttaCentral.net bases its aligned translations on the [Early Buddhist Texts (EBTs)](https://github.com/suttacentral/bilara-data/tree/published/root/pli/ms) found in the Mahāsańghīti.
+The term "aligned" refers to the process of aligning Pali documents using "segment identifiers" to distinguish 
 translatable semantic units of text. 
 For example, we have the segment identifier "mn8:1.1", which aligns all translations across multiple languages:
 
@@ -51,7 +51,23 @@ from using SC-Voice.net technology for particular languages:
 
 #### MS-DPD
 MS-DPD is a Javascript library developed for hosting DPD and its translations within SC-Voice.net.
- 
+MS-DPD does not include the full DPD and is designed for web use as a library:
+
+| Application | Lookup words | Definition Headwords | Data MB
+| :---- | :---- | :---- | :---
+| DPD | 1264999 | 80303 | 2027.88
+| MS-DPD | 131735 |  61394 | 22.99
+
+MS-DPD language specific data for each language is dynamically imported on demand and is about 3-4MB.
+MS-DPD is available in npm as multiple packages:
+
+* @sc-voice/ms-dpd@2.46.0 
+* @sc-voice/ms-dpd-de@2.46.0 
+* @sc-voice/ms-dpd-en@2.46.0
+* @sc-voice/ms-dpd-es@2.46.0
+* @sc-voice/ms-dpd-fr@2.46.0 
+* @sc-voice/ms-dpd-pt@2.46.0
+
 #### DPD Database
 MS-DPD uses the DPD SQLite database as the exclusive source for DPD information.
 The tables currently used by MS-DPD comprise:

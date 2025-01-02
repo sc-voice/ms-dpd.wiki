@@ -115,14 +115,18 @@ character; quality; nature|||
 ```
 
 ### Importing RU for MS-DPD
-Importing RU for the MS-DPD is straightforward and could be incorporated into am NS-DPD script to be executed with each DPD updated.
-Since MS-DPD relies on the SQLite database published with each update, the script would need to use the following SQL to get the all the RU definitions:
+Importing RU for the MS-DPD is straightforward and is handled by the `build-dpd` script that is executed with each DPD update.
+Since MS-DPD relies on the SQLite database published with each update, the script uses the following SQL to get the all the RU definitions:
 
 ```
  select id, ru_meaning meaning_1, ru_meaning_raw meaning_2, ru_meaning_lit meaning_lit from russian
 ```
 
-The output of this SQL command could be processed by [sql-dpd.mjs](https://github.com/sc-voice/ms-dpd/blob/main/scripts/js/sql-dpd.mjs) ot generate the RU MS-DPD translation files in the manner that the [EN MS-DPD definitions](https://github.com/sc-voice/ms-dpd/blob/main/dpd/en/definition-en.mjs) file is currently created.
+The output of this SQL command is processed by [sql-dpd.mjs](https://github.com/sc-voice/ms-dpd/blob/main/scripts/js/sql-dpd.mjs) to generate the [RU MS-DPD definitions](https://github.com/sc-voice/ms-dpd/blob/main/dpd/ru/definition-ru.mjs).
+
+The latest version of MS-DPD CLI now understands RU:
+
+![RU devi image](https://github.com/sc-voice/ms-dpd/blob/85a8c76fb760ea8c8a066299c187d9cbac2c73e7/public/img/dpd-devi-ru.png?raw=true)
 
 ### Synchronizing DPD EN/RU definitions
 SQL databases generally do not track changes to individual rows although SQL Lite does provide support for audit tables and triggers.
@@ -133,8 +137,8 @@ Individual translators could then consult the audit logs as a guide to keeping t
 ### Synchronizing MS-DPD EN/RU definitions
 The user experience for MS-DPD RU content is governed by several files maintained by different teams:
 
-* **@sc-voice.net/ms-dpd/dpd/ru/definition-ru.mjs** DPD/EBT headword content from `russian` merged automatically by `merge-en`
-* **@sc-voice.net/ms-dpd/dpd/ru/abbreviation-ru.mjs** MS-DPD RU grammatical abbreviations based on DPD lookup abbreviations (maintained by RU DPD team)
+* **@sc-voice.net/ms-dpd/dpd/ru/definition-ru.mjs** DPD/EBT headword content from `russian` updated entirely by `build-dpd`
+* **@sc-voice.net/ms-dpd/dpd/ru/abbreviation-ru.mjs** MS-DPD RU grammatical abbreviations updated entirely by `build-dpd`
 * **@sc-voice.net/ebt-vue3/src/i18n/ru.ts** web page user interface for RU (maintained by RU Tipitaka translators)
 
 These files are maintained in different ways described in detail as follows.
@@ -142,10 +146,15 @@ These files are maintained in different ways described in detail as follows.
 #### **definition-ru.mjs** EN/RU Synchronized in DPD
 If the DPD RU is always synchronized with DPD EN, then the process for MS-DPD RU updates is quite simple: overwrite the MS-DPD RU definitions with their updated versions from the `russian` table. Since the merges would happen in DPD, integrating them would be a simple automatic replacement of content of `definition-ru.mjs` with the latest content from `russian`.
 
-#### **abbreviation-ru.mjs** MS-DPD RU translations
-As far as I know, there is no mechanism in DPD for handling internationalization (i18n) of grammatical abbreviations (e.g., "masc").
-MS-DPD draws those abbreviations from the DPD looku
-An alternate scenario arises if the RU DPD is limited to EBT content. Currently there are 53418 rows in `russian` which is slightly less than the 61394 headwords tracked in MS-DPD for EBTs. In this scenario, the RU translation team would simply update a 
+#### **abbreviation-ru.mjs** EN/RU Synchronized in DPD
+Given that RU abbreviations are already in DPD, we assume they are updated along with RU definitions.
+
+MS-DPD abbreviations for RU are drawn from the `lookup` table fields: `ru_abbrev`, `ru_meaning`. Untranslated definitions are copied over from their EN counterpart. All RU abbreviations in MS-DPD are automatically generated from`lookup`. 
+
+#### **i18n/ru.ts** RU Tipitaka translators
+Different translations teams are working with SuttaCentral Bilara. I18n considerations for RU web content will be made directly by those RU teams and will not impact the MS-DPD RU translation team.
+
+
 
 
 

@@ -67,6 +67,7 @@ MS-DPD is available in npm as multiple packages:
 * @sc-voice/ms-dpd-es@2.46.0 (language specific library)
 * @sc-voice/ms-dpd-fr@2.46.0 (language specific library)
 * @sc-voice/ms-dpd-pt@2.46.0 (language specific library)
+* @sc-voice/ms-dpd-ru@2.46.0 (language specific library)
 
 #### DPD Database
 MS-DPD uses the DPD SQLite database as the exclusive source for DPD information.

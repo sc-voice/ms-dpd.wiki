@@ -131,8 +131,21 @@ This simple design could support the DPD translations included within DPD itself
 Individual translators could then consult the audit logs as a guide to keeping their own DPD language tables synchronized with the main `dpd_headword` table.
 
 ### Synchronizing MS-DPD EN/RU definitions
-If the DPD RU is always synchronized with DPD EN, then the process for MS-DPD RU updates is quite simple: overwrite the MS-DPD RU definitions with their updated versions.
+The user experience for MS-DPD RU content is governed by several files maintained by different teams:
 
+* **@sc-voice.net/ms-dpd/dpd/ru/definition-ru.mjs** DPD/EBT headword content from `russian` merged automatically by `merge-en`
+* **@sc-voice.net/ms-dpd/dpd/ru/abbreviation-ru.mjs** MS-DPD RU grammatical abbreviations based on DPD lookup abbreviations (maintained by RU DPD team)
+* **@sc-voice.net/ebt-vue3/src/i18n/ru.ts** web page user interface for RU (maintained by RU Tipitaka translators)
+
+These files are maintained in different ways described in detail as follows.
+
+#### **definition-ru.mjs** EN/RU Synchronized in DPD
+If the DPD RU is always synchronized with DPD EN, then the process for MS-DPD RU updates is quite simple: overwrite the MS-DPD RU definitions with their updated versions from the `russian` table. Since the merges would happen in DPD, integrating them would be a simple automatic replacement of content of `definition-ru.mjs` with the latest content from `russian`.
+
+#### **abbreviation-ru.mjs** MS-DPD RU translations
+As far as I know, there is no mechanism in DPD for handling internationalization (i18n) of grammatical abbreviations (e.g., "masc").
+MS-DPD draws those abbreviations from the DPD looku
+An alternate scenario arises if the RU DPD is limited to EBT content. Currently there are 53418 rows in `russian` which is slightly less than the 61394 headwords tracked in MS-DPD for EBTs. In this scenario, the RU translation team would simply update a 
 
 
 

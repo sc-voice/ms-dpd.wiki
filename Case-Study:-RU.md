@@ -155,6 +155,15 @@ MS-DPD abbreviations for RU are drawn from the `lookup` table fields: `ru_abbrev
 #### **i18n/ru.ts** RU Tipitaka translators
 Different translations teams are working with SuttaCentral Bilara. I18n considerations for RU web content will be made directly by those RU teams and will not impact the MS-DPD RU translation team.
 
+### Other
+
+#### meaning_raw
+In the main DPD, the `meaning_2` field holds definitions per Buddhadatta.
+In the Russian schema, the `ru_meaning_raw` field holds unreviewed definitions generated via AI.
+Both of these fields have the semantics of "unreviewed text", which can hold content from either source.
+
+In MS-DPD definition files, unreviewed content is store in the `meaning_raw` column, which is only populated in the absence of content in the `meaning_1` field.
+
 
 
 

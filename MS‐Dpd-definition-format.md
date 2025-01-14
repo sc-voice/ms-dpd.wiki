@@ -32,6 +32,6 @@ Language-independent headword information is stored in `dpd/LANGCODE/definition-
 Definition fields are:
 
 * `meaning_1` reviewed meaning
-* `meaning_raw` unreviewed meaning from sources such as Buddhadatta or AI language translators
+* `meaning_raw` unreviewed meaning from sources such as Buddhadatta or AI language translators. No value if `meaning_1` is present.
 * `meaning_lit` literal meaning
 

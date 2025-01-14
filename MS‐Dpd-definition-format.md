@@ -1,0 +1,28 @@
+## MS-DPD definition format
+DPD headword entries are stored in MS-DPD definition JSON files.
+MS-DPD has both _language-specific_ definition files as well as _language-independent_ definition files.
+For example, the `pos` or _part-of-speech_ field is language-independent,
+whereas `meaning_1` is language-dependent headword information.
+Definitions are stored using JSON file format. 
+Each definition file is a single Javascript object formatted with one row per line for change management.
+Field values are concatenated into a string using the vertical line character "|".
+
+### Headword keys
+DPD uses numeric headword ids such as 12345.
+MS-DPD uses `src/headword-key.mjs` to encode/decode headword ids as compact 3-character _headword keys_.
+As DPD grows and headword ids proliferate up to numbers as large as 238327, MS-DPD will remain 3-characters.
+Headword keys are easier to remember than headword ids and take up less room in definition files.
+
+### Language-independent definitions
+Language-independent headword information that is common to all contemporary languages is stored in `dpd/definition-pali.mjs`.
+See [DPD headwords table](https://github.com/digitalpalidictionary/dpd-db/blob/main/docs/dpd_headwords_table.md)
+for information on the semantics of individual language
+### Language-specific definitions
+Language-independent headword information is stored in `dpd/LANGCODE/definition-LANGCODE.mjs` files, where LANGCODE is the two-letter ISO abbreviation for a language (e.g., en, pt, es, fr, de, ru).
+
+Definition fields are:
+
+* `meaning_1` reviewed meaning
+* `meaning_raw` unreviewed meaning from sources such as Buddhadatta or AI language translators
+* `meaning_lit` literal meaning
+

@@ -52,7 +52,13 @@ The DE translator will then be able to update the DE text to include any further
     }
   },
 ```
+To complete this step, be sure to add the new files and commit them with a comment that includes the DPD release name.
 
+### publish
+The final script publishes a new version of the MS-DPD library,
+which comprises one library for the shared code and definitions as well as a package for each language-dependent translation.
+
+### MS-DPD Translators
 The DPD is updated regularly, so merge files may accumulate.
 MS-DPD translators may update the merge files `comment` field
 as they wish to help them manage their own translations of the 

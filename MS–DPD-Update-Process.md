@@ -6,12 +6,14 @@ Those changes are then propagated into the multilingual [[MS–DPD Definition Fi
 This document describes the MS-DPD update process.
 
 ### DPD Updates                                                                                                                                           
-To update the MS-DPD library from a new DPD release open a Linux prompt:                                                                                                               
-
+To update the MS-DPD library from a new DPD release open a Linux prompt.
+In the following, replace `DPD_VERSION` with the actual DPD version (e.g., 2025-01-13).
 ```                                                                                                                                                       
 ./scripts/dpd-install
 ./scripts/build-dpd
 ./scripts/merge-lang HEAD
+git add .
+git -am commit DPD_VERSION
 ./scripts/publish
 ```                                                                                                                                                       
 

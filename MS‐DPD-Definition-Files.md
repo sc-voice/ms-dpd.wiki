@@ -1,8 +1,17 @@
-## MS-DPD definition format
+## MS-DPD Definition Files
 DPD headword entries are stored in MS-DPD definition JSON files.
+For example, the EN definition file is [dpd/en/definition-en.mjs](https://github.com/sc-voice/ms-dpd/blob/main/dpd/en/definition-en.mjs).
+The EN definition file is directly driven by DPD updates as described in [[MS-DPD UpdateProcess]].
+
+Since MS-DPD is multi-lingual, it has other definition files such as 
+[dpd/en/definition-de.mjs](https://github.com/sc-voice/ms-dpd/blob/main/dpd/de/definition-de.mjs).
+These are _language-specific_ definition files.
+
 MS-DPD has both _language-specific_ definition files as well as _language-independent_ definition files.
 For example, the `pos` or _part-of-speech_ field is language-independent,
 whereas `meaning_1` is language-dependent headword information.
+The _language-independent_ definitions are stored in
+[dpd/definition-pali.mjs](https://github.com/sc-voice/ms-dpd/blob/main/dpd/definition-pali.mjs).
 
 Definitions are stored using JSON file format. 
 Each definition file is a single Javascript object formatted with one row per line for change management.

@@ -1,7 +1,7 @@
 ## MS-DPD Definition Files
 DPD headword entries are stored in MS-DPD definition JSON files.
 For example, the EN definition file is [dpd/en/definition-en.mjs](https://github.com/sc-voice/ms-dpd/blob/main/dpd/en/definition-en.mjs).
-The EN definition file is directly driven by DPD updates as described in [[MS-DPD UpdateProcess]].
+The EN definition file is directly driven by DPD updates as described in [[MS–DPD Update Process]].
 
 Since MS-DPD is multi-lingual, it has other definition files such as 
 [dpd/en/definition-de.mjs](https://github.com/sc-voice/ms-dpd/blob/main/dpd/de/definition-de.mjs).

@@ -7,6 +7,7 @@ Once reviewed, each entry can be upgraded to the `meaning_1` field, which classi
 
 To illustrate this process, here are some examples.
 
+* **MS-DPD fields**: `meaning_1|meaning_raw|meaning_lit`
 * **DPD**: calming; stilling; settling; giving peace||causing to be calm
 * **DeepL/PT:** |*acalmar; acalmar; acalmar*; dar paz|*provocar a calma*
 * **Reviewer (Karl Lew)/PT**: acalmar; aquietar; assentar; dar paz||causando calma

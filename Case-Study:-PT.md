@@ -2,29 +2,29 @@ The initial MS-DPD Portuguese (PT) translations are made by [DeepL](https://deep
 
 ### Process Overview
 Translations were made from the EN headword definitions of the [Digital Pali Dictionary DPD](https://dpdict.net).
-The initial translations made by DeepL are placed in the `meaning_raw` field, which classifies them as "provisional content pending human review".  
+The initial translations made by DeepL are placed in the `meaning_raw` field, which classifies them as "provisional content pending human review".
 Once reviewed, each entry can be upgraded to the `meaning_1` field, which classifies them as "human-reviewed content".
 
 To illustrate this process, here are some examples.
 
-> **DPD**: calming; stilling; settling; giving peace||causing to be calm
-> **DeepL/PT:** |*acalmar; acalmar; acalmar*; dar paz|*provocar a calma*
-> **Reviewer (Karl Lew)/PT**: acalmar; aquietar; assentar; dar paz||causando calma
+* **DPD**: calming; stilling; settling; giving peace||causing to be calm
+* **DeepL/PT:** |*acalmar; acalmar; acalmar*; dar paz|*provocar a calma*
+* **Reviewer (Karl Lew)/PT**: acalmar; aquietar; assentar; dar paz||causando calma
 
-DeepL did not do well here.  The word "acalmar" is clumsily used for three different EN words. And we have also ended up with the rather peculiar turn of phrase "provocar a calma" (provoking calm? :laughing:).  
+DeepL did not do well here.  The word "acalmar" is clumsily used for three different EN words. And we have also ended up with the rather peculiar turn of phrase "provocar a calma" (provoking calm? :laughing:).
 In cases like this, human review can produce a better result.
 
-Oddly, in other cases, review is more difficult:
+Notably, in other cases, review is more difficult:
 
-> DPD: |fortunate|having good fortune quality
-> DeepL/PT: |feliz|ter qualidade de sorte
-> Reviewer (Karl Lew)/PT: ????
+* **DPD**: |fortunate|having good fortune quality
+* **DeepL/PT**: |feliz|ter qualidade de sorte
+* **Reviewer (Karl Lew)/PT**: ????
 
 The word "fortunate" is strongly tied to "gain". And the word "gain" is a very very tricky one to get right by itself, especially since it has strong implications for wrong/right view. 
 In this case, it is important to think carefully about careful and consistent translation throughout and entire corpus.
 This means that a full review will need to happen _after more thought_.
 
-So the DeepL/PT meaning as `meaning_raw` (i.e., provisional and unreviewed).  
+Because the review is uncertain at this time, the DeepL/PT meaning is left as `meaning_raw` (i.e., provisional and unreviewed).  
 This is a "raw translation" that will be specially marked as such in applications. 
 
 Overall it is good to distinguish DeepL content from human content.

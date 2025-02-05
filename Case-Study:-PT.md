@@ -22,7 +22,7 @@ Notably, in other cases, review is more difficult:
 * **Reviewer (Karl Lew)/PT**: ????
 
 The word "fortunate" is strongly tied to "gain". And the word "gain" is a very very tricky one to get right by itself, especially since it has strong implications for wrong/right view. 
-In this case, it is important to think carefully about careful and consistent translation throughout and entire corpus.
+In this case, it is important to think carefully about comprehensive and consistent translation throughout and entire corpus.
 This means that a full review will need to happen _after more thought_.
 
 Because the review is uncertain at this time, the DeepL/PT meaning is left as `meaning_raw` (i.e., provisional and unreviewed).  

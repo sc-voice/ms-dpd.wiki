@@ -1,3 +1,5 @@
+[EN](https://github.com/sc-voice/ms-dpd/wiki/Case-Study:-PT)
+[PT](https://github.com/sc-voice/ms-dpd/wiki/Case-Study:-PT_PT)
 The initial MS-DPD Portuguese (PT) translations are made by [DeepL](https://deepl.com) and reviewed by Karl Lew in consulation with [Michaelis PT Diçionário](https://michaelis.uol.com.br/) as well as the [SuttaCentral PT dictionary](https://suttacentral.net). 
 
 ### Process Overview

@@ -1,6 +1,8 @@
 [EN](https://github.com/sc-voice/ms-dpd/wiki/Case-Study:-PT)
 [PT](https://github.com/sc-voice/ms-dpd/wiki/Case-Study:-PT_PT)
 
+<details>
+<summary>Portuguêse (PT)</summary>
 As traduções iniciais para o português (PT) do MS-DPD são feitas por [DeepL](https://deepl.com) e revistas por Karl Lew em consulta com o [Michaelis PT Diçionário](https://michaelis.uol.com.br/), bem como com o [Dicionário SuttaCentral PT](https://suttacentral.net).
 
 ### Visão geral do processo
@@ -39,4 +41,4 @@ De um modo geral, é bom distinguir o conteúdo DeepL do conteúdo humano.
 Para manter essa distinção, é importante ter commits separados no Github
 para [DeepL traduções e revisões humanas] (https://github.com/sc-voice/ms-dpd/commits/main/dpd/pt).
 Esta separação fornece mais contexto para futuras revisões.
-
+</details>

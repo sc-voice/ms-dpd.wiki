@@ -1,5 +1,5 @@
 <details>
-<summary>English (EN)</summary>
+<summary>[EN] English</summary>
 The initial MS-DPD Portuguese (PT) translations are made by [DeepL](https://deepl.com) and reviewed by Karl Lew in consulation with [Michaelis PT Diçionário](https://michaelis.uol.com.br/) as well as the [SuttaCentral PT dictionary](https://suttacentral.net). 
 
 ### Process Overview
@@ -41,7 +41,7 @@ This separation provides more context for future reviews.
 </details>
 
 <details>
-<summary>Portuguêse (PT)</summary>
+<summary>[PT] Portuguêse</summary>
 As traduções iniciais para o português (PT) do MS-DPD são feitas por [DeepL](https://deepl.com) e revistas por Karl Lew em consulta com o [Michaelis PT Diçionário](https://michaelis.uol.com.br/), bem como com o [Dicionário SuttaCentral PT](https://suttacentral.net).
 
 ### Visão geral do processo

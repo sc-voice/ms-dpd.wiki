@@ -23,11 +23,15 @@ Notably, in other cases, review is more difficult:
 
 The word "fortunate" is strongly tied to "gain". And the word "gain" is a very very tricky one to get right by itself, especially since it has strong implications for wrong/right view. 
 In this case, it is important to think carefully about comprehensive and consistent translation throughout and entire corpus.
-This means that a full review will need to happen in the context of a _comprehensive review_.
+This means that additional changes will need to be made in the context of a future _comprehensive review_.
 
 Because the review is uncertain at this time, the DeepL/PT meaning is left as `meaning_raw` (i.e., provisional and unreviewed).  
 This is a "raw translation" that will be specially marked as such in applications. 
 
+### Comprehensive Review
+To complete the review process, a comprehensive review will need to define and address translations of words that have deeper meaning in Buddhism.
+
+### Audit Trail
 Overall it is good to distinguish DeepL content from human content.
 To maintain that distinction, it is important to have separate commits to Github 
 for [DeepL translations and human reviews](https://github.com/sc-voice/ms-dpd/commits/main/dpd/pt).

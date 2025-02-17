@@ -93,7 +93,7 @@ Since the DPD is a Pali dictionary,
 we can used DBWEs to align legacy sutta translations in any MS-DPD language
 to the SuttaCentral segment numbering:
 
-> [MN8:1.1](https://suttacentral.net/mn8/en/sujato#mn8:1.1): Evaṁ me sutaṁ—
+> [MN8:1.1](https://suttacentral.net/mn8/en/sujato#mn8:1.1): Evaṁ me sutaṁ—  
 > [MN8:1.1](https://suttacentral.net/mn8/en/sujato#mn8:1.1): So I have heard.
 
 Using DBWEs, we can match up the following text from `Môhan Wijayaratna`. 

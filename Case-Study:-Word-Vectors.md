@@ -61,7 +61,7 @@ These formulas do take context into account so that words like `the` have zero
 effect on the word vector.
 To see this in action, let's look at an actual MS-DPD word vector.
 
-Here is the MS-DPD tf-idf word vector for `evaṁ me sutaṁ`:
+Here is the MS-DPD tf-idf word vector for `evaṁ me sutaṁ`. You can see that the word `le` (EN: `the`) occurs at the end of the vector with a small, insignificant number:
 
 ```
 entendu:0.075,moi:0.050,je:0.036,ma:0.025,mes:0.025,

@@ -82,7 +82,7 @@ This is a rather large word vector, but oddly enough,
 we can see that the most important element of the word vector
 is `entendu` and the second most important element is `moi`.
 And overall, we can see that this rather large word vector
-is [comparable](https://en.wikipedia.org/wiki/Cosine_similarity) to `donc j'ai entendu`, which is the 
+is [comparable](https://en.wikipedia.org/wiki/Cosine_similarity) to `donc j'ai entendu`, which is one 
 FR translation of `so i have heard`, which is the EN translation of
 `evaṁ me sutaṁ`.
 
@@ -98,7 +98,7 @@ to the SuttaCentral segment numbering:
 
 Using DBWEs, we can match up the following text from `Môhan Wijayaratna`. 
 
-> Ainsi ai-je entendu : une fois le Bienheureux séjournait dans le parc d’Anāthapiṇḍika, au bois de Jeta, près de la ville de Sāvatthi.
+> **Ainsi ai-je entendu **: une fois le Bienheureux séjournait dans le parc d’Anāthapiṇḍika, au bois de Jeta, près de la ville de Sāvatthi.
 
 We can match it up with `MN8:1.1` because that segment has the highest matching score based on DBWEs.
 The neighboring segments return lower scores:

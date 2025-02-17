@@ -98,7 +98,7 @@ to the SuttaCentral segment numbering:
 
 Using DBWEs, we can match up the following text from `Môhan Wijayaratna`. 
 
-> **Ainsi ai-je entendu **: une fois le Bienheureux séjournait dans le parc d’Anāthapiṇḍika, au bois de Jeta, près de la ville de Sāvatthi.
+> **Ainsi ai-je entendu**: une fois le Bienheureux séjournait dans le parc d’Anāthapiṇḍika, au bois de Jeta, près de la ville de Sāvatthi.
 
 We can match it up with `MN8:1.1` because that segment has the highest matching score based on DBWEs.
 The neighboring segments return lower scores:

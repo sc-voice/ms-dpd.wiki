@@ -137,8 +137,8 @@ In the above we see that MN8 starts out with unrepeated segments `mn8:0.1`..`mn8
 But then we see that an interesting pattern emerges with segment `mn8:3.1`.
 It is interesting because `mn8:3.1` is similar (i.e., 0.875) to `mn8:3.4`, the only difference only being in who is being addressed.
 
-> [MN8:3.1](https://suttacentral.net/mn8/pli/ms#mn8:3.1): “yā imā, bhante, anekavihitā diṭṭhiyo loke uppajjanti—
-> [MN8:3.4](https://suttacentral.net/mn8/pli/ms#mn8:3.4): “Yā imā, cunda, anekavihitā diṭṭhiyo loke uppajjanti—
+> [MN8:3.1](https://suttacentral.net/mn8/pli/ms#mn8:3.1): “yā imā, bhante, anekavihitā diṭṭhiyo loke uppajjanti—  
+> [MN8:3.4](https://suttacentral.net/mn8/pli/ms#mn8:3.4): “Yā imā, cunda, anekavihitā diṭṭhiyo loke uppajjanti—  
 
 Understanding that repetition forms groups of meaning, we can also understand that paragraphs should not split groups.
 Indeed, we would not want to mix what the Buddha said with what Cunda said _even if they used the same words_.

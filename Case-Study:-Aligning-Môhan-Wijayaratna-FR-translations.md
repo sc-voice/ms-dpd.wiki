@@ -110,7 +110,7 @@ Will repetition help?
 #### Detecting repetition
 To determine the relevance of a text segment to a paragraph we have to look at the structure of repetition used within the suttas.
 MN8 is a classic example of such repetition with the repetition of `Tassa evamassa:`.
-Indeed, `Tassa evamassa:` marks the beginning of a block of related segments, and THAT use is quite important, since paragraphs serve the same function.
+Indeed, `Tassa evamassa:` marks the beginning of a block of related segments, and THAT use is quite important, since paragraphs serve the same grouping function.
 Since `Tassa evamassa:` is repeated in MN8, its presence is indeed relevant.
 
 Fortunately, we can use our similarity function to detect relationships between segments.
@@ -118,16 +118,17 @@ In particular, we can use repetition to detect groups of repeated text.
 In fact, here are some of the groups detected in MN8:
 
 ```
-d8r.addCorpusSutta: [1]mn8:0.1#1  G1 1.000g  0.000p                                                                                                           
-d8r.addCorpusSutta: [1]mn8:0.2#2  G2 1.000g  0.000p                                                                                                           
-d8r.addCorpusSutta: [1]mn8:1.1#3  G3 1.000g  0.000p                                                                                                           
-d8r.addCorpusSutta: [1]mn8:1.2#4  G4 1.000g  0.000p                                                                                                           
-d8r.addCorpusSutta: [1]mn8:2.1#5  G5 1.000g  0.062p                                                                                                           
-d8r.addCorpusSutta: [1]mn8:3.1#6  G6_9 0.875g  0.000p                                                                                                         
-d8r.addCorpusSutta: [1]mn8:3.2#7  G7_10 1.000g  0.000p                                                                                                        
+d8r.addCorpusSutta: [1]mn8:0.1#1  G1 1.000g  0.000p                                 
+d8r.addCorpusSutta: [1]mn8:0.2#2  G2 1.000g  0.000p                           
+d8r.addCorpusSutta: [1]mn8:1.1#3  G3 1.000g  0.000p                             
+d8r.addCorpusSutta: [1]mn8:1.2#4  G4 1.000g  0.000p                                
+d8r.addCorpusSutta: [1]mn8:2.1#5  G5 1.000g  0.062p 
+d8r.addCorpusSutta: [1]mn8:1.2#4  G4 1.000g  0.000p                         
+d8r.addCorpusSutta: [1]mn8:3.1#6  G6_9 0.875g  0.000p                                   
+d8r.addCorpusSutta: [1]mn8:3.2#7  G7_10 1.000g  0.000p                                 
 d8r.addCorpusSutta: [1]mn8:3.3#8  G8 1.000g  0.000p 
-d8r.addCorpusSutta: [1]mn8:3.4#9  G6_9 0.875g  0.000p                                                                                                         
-d8r.addCorpusSutta: [1]mn8:3.5#10  G7_10 1.000g  0.000p                                                                                                       
+d8r.addCorpusSutta: [1]mn8:3.4#9  G6_9 0.875g  0.000p                          
+d8r.addCorpusSutta: [1]mn8:3.5#10  G7_10 1.000g  0.000p                          
 d8r.addCorpusSutta: [1]mn8:3.6#11  G11 1.000g  0.000p 
 ...
 ```

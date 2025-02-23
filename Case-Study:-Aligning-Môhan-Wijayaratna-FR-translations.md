@@ -115,9 +115,40 @@ Since `Tassa evamassa:` is repeated in MN8, its presence is indeed relevant.
 
 Fortunately, we can use our similarity function to detect relationships between segments.
 In particular, we can use repetition to detect groups of repeated text.
+In fact, here are some of the groups detected in MN8:
 
 ```
+d8r.addCorpusSutta: [1]mn8:0.1#1  G1 1.000g  0.000p                                                                                                           
+d8r.addCorpusSutta: [1]mn8:0.2#2  G2 1.000g  0.000p                                                                                                           
+d8r.addCorpusSutta: [1]mn8:1.1#3  G3 1.000g  0.000p                                                                                                           
+d8r.addCorpusSutta: [1]mn8:1.2#4  G4 1.000g  0.000p                                                                                                           
+d8r.addCorpusSutta: [1]mn8:2.1#5  G5 1.000g  0.062p                                                                                                           
+d8r.addCorpusSutta: [1]mn8:3.1#6  G6_9 0.875g  0.000p                                                                                                         
+d8r.addCorpusSutta: [1]mn8:3.2#7  G7_10 1.000g  0.000p                                                                                                        
+d8r.addCorpusSutta: [1]mn8:3.3#8  G8 1.000g  0.000p 
+d8r.addCorpusSutta: [1]mn8:3.4#9  G6_9 0.875g  0.000p                                                                                                         
+d8r.addCorpusSutta: [1]mn8:3.5#10  G7_10 1.000g  0.000p                                                                                                       
+d8r.addCorpusSutta: [1]mn8:3.6#11  G11 1.000g  0.000p 
+...
 ```
+
+In the above we see that MN8 starts out with unrepeated segments `mn8:0.1`..`mn8:2.1`.
+But then we see that an interesting pattern emerges with segment `mn8:3.1`.
+It is interesting because `mn8:3.1` is similar (i.e., 0.875) to `mn8:3.4`, the only difference only being in who is being addressed.
+
+> [MN8:3.1](https://suttacentral.net/mn8/pli/ms#mn8:3.1): “yā imā, bhante, anekavihitā diṭṭhiyo loke uppajjanti—
+> [MN8:3.4](https://suttacentral.net/mn8/pli/ms#mn8:3.4): “Yā imā, cunda, anekavihitā diṭṭhiyo loke uppajjanti—
+
+Understanding that repetition forms groups of meaning, we can also understand that paragraphs should not split groups.
+Indeed, we would not want to mix what the Buddha said with what Cunda said _even if they used the same words_.
+So repetition is absolutely crucial for correct alignment.
+One might even be inclined to think that repetition is a key feature of the Tipitaka that has ensured its error-free transmission through millenia. 
+Repetition is critical for error-free information transfer today, and the Tipitaka's reliance on precise repetition certainly resonates with [modern error correction and detection](https://en.wikipedia.org/wiki/Error_detection_and_correction).
+
+For alignment, then, we can use repetition to define alignment groups that will increase alignment precision.
+
+
+
  
 
 

@@ -32,7 +32,26 @@ The FR Môhan Wijayaratna translations (FRMW) are non-aligned.
 Yet with some effort, they can indeed be aligned.
 There are, however, some challenges:
 
-* **Many-to-1 alignment:** The FRMW comprise 67 paragraphs to be aligned with 170 segments. 
-* **Differences in contemporary translations:** Although contemporary aligned suttas can assist alignments, the task is complicated when the vocabulary differs. E.g., "sallekha" has been translated as "effacement" as well as "déracinement". Although the (Digital Pali Dictionary (DPD)](https://dpdict.net) has been enormously helpful in addressing these differences, in this particular case, the FR translation of the DPD via DeepL does not cover both words. Indeed, the two words are [not considered FR synonyms](https://www.synonymo.fr/synonyme/effacement).
-* **Embedding key phrases:** Repetition is mnemonic, and the Pali suttas are designed to be mnemonic with their use of either literal repetition or template-driven repetition, where the latter calls attention to certain key phrases. E.g., "Others will X, here we will not X". When translations rely on paragraph structure that collects common information into a single paragraph, the key phrases get lost deep within a paragraph.
+* Many-to-1 alignment
+* Differences in contemporary translations
+* Obscured key phrases
 
+These challenges are all solvable with care, but they do warrant careful consideration.
+
+#### Many-to-1 alignment
+The FRMW comprise 67 paragraphs to be aligned with 170 segments. 
+Since the alignment is not 1-to-1, a paragraph will typically be mapped to one or more segments.
+In addition, there may be text segments without a matching paragraph.
+Finally, there may be annotative paragraphs in the translation with no correspondence to the Tipitaka.
+
+#### Differences in contemporary translations
+Although contemporary aligned suttas can assist alignments, the task is complicated when the vocabulary differs. E.g., "sallekha" has been translated as "effacement" as well as "déracinement". Although the (Digital Pali Dictionary (DPD)](https://dpdict.net) has been enormously helpful in addressing these differences, in this particular case, the FR translation of the DPD via DeepL does not cover both words. Indeed, the two words are [not considered FR synonyms](https://www.synonymo.fr/synonyme/effacement).
+
+#### Obscured key phrases
+Repetition is mnemonic, and the Pali suttas are designed to be mnemonic with their use of either literal repetition or template-driven repetition, where the latter calls attention to certain key phrases. E.g., "Others will X, here we will not X". When translations rely on paragraph structure that collects common information into a single paragraph, the Pali emphasis on key phrases often gets lost deep within a paragraph.
+
+Key phrase in Pali repeated eight times by itself in MN8:
+> [MN8:4.2](https://suttacentral.net/mn8/pli/ms#mn8:4.2): Tassa evamassa: 
+
+Obscured key phrase embedded within a sentence within a paragraph:
+> Se voit, Ô Cunda, la situation où un certain bhikkhu, s’étant séparé du désir, s’étant séparé des pensées inefficaces, entre dans le premier jhāna pourvu de raisonnement et de réflexion, qui est joie et bonheur, né de la séparation des choses mauvaises et il y demeure. **Chez lui peut se produire une pensée** orgueilleuse en se disant : “Je demeure en ayant déraciné [les souillures mentales]”. Ces jhānas, ô Cunda, ne sont pas appelés “les états déracinés [des souillures mentales]” dans cette discipline noble. Par contre, dans cette discipline noble, ils sont appelés “les demeures heureuses où l’on vit dans cette vie présente”.

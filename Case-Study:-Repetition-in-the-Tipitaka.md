@@ -65,7 +65,7 @@ The similarity score for an exact match is 1. For example, comparing the followi
 > [MN8:4.2](https://suttacentral.net/mn8/pli/ms#mn8:4.2): Tassa evamassa:  
 
 #### Simlarity Completely different
-The IDF score for a complete mismatch is 0. For example, the two following segments have no words in common:
+The TFIDF similarity score for a complete mismatch is 0. For example, the two following segments have no words in common:
 
 > [MN8:4.2](https://suttacentral.net/mn8/pli/ms#mn8:4.2): Tassa evamassa:    
 > [MN8:4.3](https://suttacentral.net/mn8/pli/ms#mn8:4.3): ‘sallekhena viharāmī’ti.    

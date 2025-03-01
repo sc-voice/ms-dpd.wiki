@@ -134,7 +134,7 @@ There is more to consider because suttas such as MN8 use repetition _hierarchica
 
 We previously discovered and named the following three groups:
 
-* G6.0 mn8:3.1… (0.857)
+* G6.9 mn8:3.1… (0.857)
 * G7.10 mn8:3.2… (1.000)
 * G8.11 mn8:3.3… (0.431)
 

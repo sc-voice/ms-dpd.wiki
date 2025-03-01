@@ -57,7 +57,7 @@ We need formulas that produce repeatable results with certainty.
 ### [Term-Frequency/Inverse-Document-Frequency](https://en.wikipedia.org/wiki/Tf%E2%80%93idf)
 Before the current reliance on AI and neural nets, the world of search engines
 relied on formulas such as the 
-[tf-idf equations](https://github.com/sc-voice/ms-dpd/wiki/Case-Study::-TFIDF).
+[tf-idf equations](https://github.com/sc-voice/ms-dpd/wiki/Case-Study:-TFIDF).
 These formulas do take context into account so that words like `the` have zero
 effect on the word vector.
 To see this in action, let's look at an actual MS-DPD word vector.

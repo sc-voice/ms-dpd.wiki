@@ -5,5 +5,5 @@ The Term-Freuency/Inverse-Document-Frequency formula is different than the stand
 $${idf(t,D)}=\log{\frac{N}{|\{d:d\in D{\text{ and }}t\in d\}|}}$$
 
 ```math
-{idf(t,D)}=\log{\frac{N}{|\{d:d\in D{\text{ and }}t\in d\}|}
+{idf(t,D)}=\log{\frac{N}{|\{d:d\in D{\text{ and }}t\in d\}|}}
 ```

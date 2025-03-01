@@ -73,7 +73,7 @@ The IDF score for a complete mismatch is 0. For example, the two following segme
 #### Simlarity Partial match
 The similarity score for similar but slightly different text is between 0 and 1.
 This is where the _idfWeight_ comes into play because we want to identify texts that share a common template.
-In the following case, the TFIDF score is 0.857 since there is only a single word different:
+In the following case, the TFIDF similarity score is 0.857 since there is only a single word different:
 
 > [MN8:3.1](https://suttacentral.net/mn8/pli/ms#mn8:3.1): “yā imā, bhante, anekavihitā diṭṭhiyo loke uppajjanti—    
 > [MN8:3.4](https://suttacentral.net/mn8/pli/ms#mn8:3.4): “Yā imā, cunda, anekavihitā diṭṭhiyo loke uppajjanti—    

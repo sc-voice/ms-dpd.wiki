@@ -1,0 +1,142 @@
+### Similarity groups
+The Tipitaka suttas rely heavily on repetition.
+Indeed, repetition is integral to the suttas and serves many purposes.
+
+* **memorization** repetition reinforces memory
+* **mindfulness** repetition with minor variations cultivates mindfulness in memorization and recitation
+* **comprehension** repetition of complex patterns trains the mind to recognize and use memorized texts within the context of their variations.
+* **error detection and correction** repetition creates rhythms that can highlight inadvertent text omissions or mutations during recitation.
+
+To study repetition in the suttas, we need to detect repetition,
+and the key to detecting repetition is a _similarity formula_.
+A similary formula is simply one that:
+
+* returns 0 if two texts have no words in common
+* returns 1 if two texts have all words in common
+* return something between when some words are in common
+
+### TFIDF
+(NOTE:this section deals math formulas that can be skipped for a general overview)
+Similarity scores are tremendously useful.
+Indeed, we rely on similarity scores with every internet search.
+And because they are so useful, there are many ways to compute similarity scores.
+Artificial Intelligence (AI) can be used to compute similarity scores.
+But there are advantages to choosing a simple and reliable formula for calculating similary.
+
+In this libray, we rely on a modified TFIDF (term-frequency/inverse-document-frequency) formula.
+The Term-Frequency/Inverse-Document-Frequency formula used in this work is different than the standard formulas described in 
+[tf-idf equations](https://en.wikipedia.org/wiki/Tf%E2%80%93idf):
+
+```math
+{idf(t,D)}=\log{\frac{N}{|\{d:d\in D{\text{ and }}t\in d\}|}}
+```
+
+The standard formula is not normalized, nor is it _tunable_.
+Normalization to the interval [0..1] provides a bounded scale for quick comparison.
+By _tunable_, we refer to a formula that allows us to change how the IDF score relates to rarity of a word in the corpus of documents.
+Empirically, an _idfWeight_ of ~1.618 proved useful in finding documents that are similar due to the sharing of many infrequent words. 
+In fact this metric is critical for examining the Tipitaka corpus, which is characterized by repetitive text having subtle changes of a few words.
+Repetition was not a key motivator for the original IDF formula.
+
+Following is the amended IDF formula used as the default for this library.
+
+```
+    idf = nDocs
+      ? 1 - Math.exp(((wdc - nDocs) / wdc) * idfWeight)
+      : 1;
+```
+
+### TFIDF Similarity
+With the normalized and tunable IDF formula, we can now generate TFIDF word vectors to calculate the similarity of two documents in a corpus.
+(see [cosine similarity comparison](https://en.wikipedia.org/wiki/Cosine_similarity)).
+Cosine similarity generates numbers in the interval [-1,1].
+However, since the TFIDF vectors are all positive, the _actual_ range of similarity scores is the interval [0,1].
+The interval [0,1] is quite useful, since the interval [0,1]can be interpreted intuitively as:
+
+* 0: nothing in common
+* 1: everything in common
+
+Some examples will help illustrate this use of TFIDF similarity.
+
+#### Simlarity Exact match
+The similarity score for an exact match is 1. For example, comparing the following segment to itself:
+
+> [MN8:4.2](https://suttacentral.net/mn8/pli/ms#mn8:4.2): Tassa evamassa:  
+
+#### Simlarity Completely different
+The IDF score for a complete mismatch is 0. For example, the two following segments have no words in common:
+
+> [MN8:4.2](https://suttacentral.net/mn8/pli/ms#mn8:4.2): Tassa evamassa:  
+> [MN8:4.3](https://suttacentral.net/mn8/pli/ms#mn8:4.3): ‘sallekhena viharāmī’ti.  
+
+#### Simlarity Partial match
+The similarity score for similar but slightly different text is between 0 and 1.
+This is where the _idfWeight_ comes into play because we want to identify texts that share a common template.
+In the following case, the TFIDF score is 0.857 since there is only a single word different:
+
+> [MN8:3.1](https://suttacentral.net/mn8/pli/ms#mn8:3.1): “yā imā, bhante, anekavihitā diṭṭhiyo loke uppajjanti—  
+> [MN8:3.4](https://suttacentral.net/mn8/pli/ms#mn8:3.4): “Yā imā, cunda, anekavihitā diṭṭhiyo loke uppajjanti—  
+
+In the following case, the similarity score is 0.433, which is lower because more words are different:
+> [MN8:4.1](https://suttacentral.net/mn8/pli/ms#mn8:4.1): Ṭhānaṁ kho panetaṁ, cunda, vijjati yaṁ idhekacco bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṁ savicāraṁ vivekajaṁ pītisukhaṁ paṭhamaṁ jhānaṁ upasampajja vihareyya.  
+> [MN8:5.1](https://suttacentral.net/mn8/pli/ms#mn8:5.1): Ṭhānaṁ kho panetaṁ, cunda, vijjati yaṁ idhekacco bhikkhu vitakkavicārānaṁ vūpasamā ajjhattaṁ sampasā danaṁ cetaso ekodibhāvaṁ avitakkaṁ avicāraṁ samādhijaṁ pītisukhaṁ dutiyaṁ jhānaṁ upasampajja vihareyya.  
+
+### Repetition groups
+The new TFIDF similarity formula allows us to detect and group repeated text within a sutta.
+To do so, we treat the sutta as a corpus of documents where each document is an individual text segment.
+Then we group all similar segments into similarity groups.
+
+We will use MN8 to illustrate how we detect and characterize repetition in the Tipitaka.
+MN8 uses extensive repetition to link concepts into a semantic web of memorable meaning.
+Individual segments are repeated, and groups of segments are also repeated.
+The resulting structure is complex.
+
+Because the structure of repetition is complex, we first dicuss _non-repeating_ text.
+Even though they are non-repeating, it is actually useful to assign a repetition group of 1 element to each non-repeating segment.
+Since these singleton groups only have 1 element, the group has a self-similarity of 1.
+Indeed, the first and second segments of MN8 assigned singleton groups which we can name: G1 and G2.
+
+> 1:G1 [MN8:0.1](https://suttacentral.net/mn8/pli/ms#mn8:0.1): Majjhima Nikāya 8 
+> ...
+> 2:G2 [MN8:0.2](https://suttacentral.net/mn8/pli/ms#mn8:0.2): Sallekhasutta 
+
+Proceeding further through MN8, we encounter our first repetition with segments 6 and 9, which have a similarity score of 0.875:
+
+> 6:G6.9 [MN8:3.1](https://suttacentral.net/mn8/pli/ms#mn8:3.1): “yā imā, bhante, anekavihitā diṭṭhiyo loke uppajjanti—  
+> ...
+> 9:G6.9 [MN8:3.4](https://suttacentral.net/mn8/pli/ms#mn8:3.4): “Yā imā, cunda, anekavihitā diṭṭhiyo loke uppajjanti—  
+
+These two segments are similar, so we assign a shared similary group named, `G6.9` (aka. Group of segment#6 and segment#9).
+The G6.9 group has a 0.857 score. This strategy seems to work quite well.
+
+Until we encounter segment#7, which is _exactly_ like segment#10.
+Fortunately, our grouping strategy also works well here. 
+We can great a new group G7.10 with a similary group score of 1 and add both segments to the new group. 
+
+> 7:G7.10 [MN8:3.2](https://suttacentral.net/mn8/pli/ms#mn8:3.2): attavādapaṭisaṁyuttā vā lokavādapaṭisaṁyuttā vā—   
+> ...
+> 10:G7.10 [MN8:3.5](https://suttacentral.net/mn8/pli/ms#mn8:3.5): attavādapaṭisaṁyuttā vā lokavādapaṭisaṁyuttā vā—   
+
+This strategy also works for segment#8, which is similar to segment#11 with a score of 0.431:
+
+> 8:G8.11 [MN8:3.3](https://suttacentral.net/mn8/pli/ms#mn8:3.3): ādimeva nu kho, bhante, bhikkhuno manasikaroto evametāsaṁ diṭṭhīnaṁ pahānaṁ hoti, evametāsaṁ diṭṭhīnaṁ paṭinissaggo hotī”ti?  
+> ...
+> 11:G8.11 [MN8:3.6](https://suttacentral.net/mn8/pli/ms#mn8:3.6): yattha cetā diṭṭhiyo uppajjanti yattha ca anusenti yattha ca samudācaranti taṁ ‘netaṁ mama, nesohamasmi, na me so attā’ti—evametaṁ yathābhūtaṁ sammappaññā passato evametāsaṁ diṭṭhīnaṁ pahānaṁ hoti, evametāsaṁ diṭṭhīnaṁ paṭinissaggo hoti. 
+
+### Overlapping groups
+
+We previously discovered and named the following three groups:
+
+* G6.0 mn8:3.1… (0.857)
+* G7.10 mn8:3.2… (1.000)
+* G8.11 mn8:3.3… (0.431)
+
+Looking at the three groups together, we notice that they _overlap_.
+Groups overlap with _hierarchical repetition_.
+With hierarchical repetition, we have the repetition of groups of repeated things.
+In this case we have two implied hierarchical groups, each having three segments:
+
+* Hierachical group #1 comprises {6:mn8:3.1, 7:mn8:3.2, 8:mn8:3.3}
+* Hierachical group #2 comprises {9:mn9:3.4, 10:mn8:3.5, 11:mn4:3.6}
+
+

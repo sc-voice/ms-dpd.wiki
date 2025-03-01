@@ -1,6 +1,31 @@
-The Term-Freuency/Inverse-Document-Frequency formula is different than the standard formulas described in 
-[tf-idf equations](https://en.wikipedia.org/wiki/Tf%E2%80%93idf).
+### Similarity groups
+The Tipitaka suttas rely heavily on repetition.
+Indeed, repetition is integral to the suttas and serves many purposes.
 
+* **memorization** repetition reinforces memory
+* **mindfulness** repetition with minor variations cultivates mindfulness in memorization and recitation
+* **comprehension** repetition of complex patterns trains the mind to recognize and use memorized texts within the context of their variations.
+* **error detection and correction** repetition creates rhythms that can highlight inadvertent text omissions or mutations during recitation.
+
+To study repetition in the suttas, we need to detect repetition,
+and the key to detecting repetition is a _similarity formula_.
+A similary formula is simply one that:
+
+* returns 0 if two texts have no words in common
+* returns 1 if two texts have all words in common
+* return something between when some words are in common
+
+### TFIDF
+(NOTE:this section deals math formulas that can be skipped for a general overview)
+Similarity scores are tremendously useful.
+Indeed, we rely on similarity scores with every internet search.
+And because they are so useful, there are many ways to compute similarity scores.
+Artificial Intelligence (AI) can be used to compute similarity scores.
+But there are advantages to choosing a simple and reliable formula for calculating similary.
+
+In this libray, we rely on a modified TFIDF (term-frequency/inverse-document-frequency) formula.
+The Term-Frequency/Inverse-Document-Frequency formula used in this work is different than the standard formulas described in 
+[tf-idf equations](https://en.wikipedia.org/wiki/Tf%E2%80%93idf):
 
 ```math
 {idf(t,D)}=\log{\frac{N}{|\{d:d\in D{\text{ and }}t\in d\}|}}
@@ -8,9 +33,10 @@ The Term-Freuency/Inverse-Document-Frequency formula is different than the stand
 
 The standard formula is not normalized, nor is it _tunable_.
 Normalization to the interval [0..1] provides a bounded scale for quick comparison.
-Additionaly, a _tunable_ formula allows us to change how the IDF score relates to rarity of a word in the corpus of documents.
+By _tunable_, we refer to a formula that allows us to change how the IDF score relates to rarity of a word in the corpus of documents.
 Empirically, an _idfWeight_ of ~1.618 proved useful in finding documents that are similar due to the sharing of many infrequent words. 
-In fact this metric is cricital for examining the Tipitaka corpus, which is characterized by repetitive text having subtle changes of a few words.
+In fact this metric is critical for examining the Tipitaka corpus, which is characterized by repetitive text having subtle changes of a few words.
+Repetition was not a key motivator for the original IDF formula.
 
 Following is the amended IDF formula used as the default for this library.
 
@@ -20,7 +46,7 @@ Following is the amended IDF formula used as the default for this library.
       : 1;
 ```
 
-### Similarity
+### TFIDF Similarity
 With the normalized and tunable IDF formula, we can now generate TFIDF word vectors to calculate the similarity of two documents in a corpus.
 (see [cosine similarity comparison](https://en.wikipedia.org/wiki/Cosine_similarity)).
 Cosine similarity generates numbers in the interval [-1,1].

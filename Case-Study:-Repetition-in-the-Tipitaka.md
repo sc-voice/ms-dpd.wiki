@@ -34,7 +34,7 @@ The Term-Frequency/Inverse-Document-Frequency formula used in this work is diffe
 
 The standard formula is not normalized, nor is it _tunable_.
 Normalization to the interval [0..1] provides a bounded scale for quick comparison.
-By _tunable_, we refer to a formula that allows us to change how the IDF score relates to rarity of a word in the corpus of documents.
+By _tunable_, we refer to a formula that allows us to change how the TFIDF similarity score relates to rarity of a word in the corpus of documents.
 Empirically, an _idfWeight_ of ~1.618 proved useful in finding documents that are similar due to the sharing of many infrequent words. 
 In fact this metric is critical for examining the Tipitaka corpus, which is characterized by repetitive text having subtle changes of a few words.
 Repetition was not a key motivator for the original IDF formula.

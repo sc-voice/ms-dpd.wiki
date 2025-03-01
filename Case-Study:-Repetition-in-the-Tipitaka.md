@@ -108,21 +108,27 @@ Proceeding further through MN8, we encounter our first repetition with segments 
 > 9:G6.9 [MN8:3.4](https://suttacentral.net/mn8/pli/ms#mn8:3.4): “Yā imā, cunda, anekavihitā diṭṭhiyo loke uppajjanti—    
 
 These two segments are similar, so we assign a shared similary group named, `G6.9` (aka. Group of segment#6 and segment#9).
-The G6.9 group has a 0.857 score. This strategy seems to work quite well.
+The G6.9 group has a 0.857 score. This strategy looks promising.
 
-Until we encounter segment#7, which is _exactly_ like segment#10.
+And at this point we encounter segment#7, which is _exactly_ like segment#10.
 Fortunately, our grouping strategy also works well here. 
-We can great a new group G7.10 with a similary group score of 1 and add both segments to the new group. 
+We can create a new group G7.10 with a similary group score of 1 (they are identical) and add both segments to the new group. 
 
 > 7:G7.10 [MN8:3.2](https://suttacentral.net/mn8/pli/ms#mn8:3.2): attavādapaṭisaṁyuttā vā lokavādapaṭisaṁyuttā vā—     
 > ...  
 > 10:G7.10 [MN8:3.5](https://suttacentral.net/mn8/pli/ms#mn8:3.5): attavādapaṭisaṁyuttā vā lokavādapaṭisaṁyuttā vā—     
 
-This strategy also works for segment#8, which is similar to segment#11 with a score of 0.431:
+Continuing on, we find that this grouping strategy also works for segment#8, which is similar to segment#11 with a score of 0.431. Notice that the human eye does not casually notice much similarity there even though there is indeed significant similarity:
 
 > 8:G8.11 [MN8:3.3](https://suttacentral.net/mn8/pli/ms#mn8:3.3): ādimeva nu kho, bhante, bhikkhuno manasikaroto evametāsaṁ diṭṭhīnaṁ pahānaṁ hoti, evametāsaṁ diṭṭhīnaṁ paṭinissaggo hotī”ti?    
 > ...  
 > 11:G8.11 [MN8:3.6](https://suttacentral.net/mn8/pli/ms#mn8:3.6): yattha cetā diṭṭhiyo uppajjanti yattha ca anusenti yattha ca samudācaranti taṁ ‘netaṁ mama, nesohamasmi, na me so attā’ti—evametaṁ yathābhūtaṁ sammappaññā passato evametāsaṁ diṭṭhīnaṁ pahānaṁ hoti, evametāsaṁ diṭṭhīnaṁ paṭinissaggo hoti.   
+
+In summary, we have found that grouping segments by similarity easily reveals the repetition built into the Tipitaka.
+This algorithm can be adjusted as needed for studying any document in the Tipitaka.
+
+However, there is even more to consider beyond simple repetition.
+There is more to consider because suttas such as MN8 use repetition _hierarchically_.
 
 ### Overlapping groups
 
@@ -133,11 +139,16 @@ We previously discovered and named the following three groups:
 * G8.11 mn8:3.3… (0.431)
 
 Looking at the three groups together, we notice that they _overlap_.
-Groups overlap with _hierarchical repetition_.
-With hierarchical repetition, we have the repetition of groups of repeated things.
-In this case we have two implied hierarchical groups, each having three segments:
+At first this seems wrong to have groups of repetitions overlap.
+What is going on?
 
-* Hierachical group #1 comprises {6:mn8:3.1, 7:mn8:3.2, 8:mn8:3.3}
-* Hierachical group #2 comprises {9:mn9:3.4, 10:mn8:3.5, 11:mn4:3.6}
+Overlapping groups are an indication of _hierarchical repetition_.
+Here we have two levels of repetition.
+Specifically, we have two larger parent groups, each having three segments:
+
+* Parent group #1 comprises {6:mn8:3.1, 7:mn8:3.2, 8:mn8:3.3}
+* Parent group #2 comprises {9:mn9:3.4, 10:mn8:3.5, 11:mn4:3.6}
+
+Indeed, by the time we get to MN8:4.4, we will see three (3) levels of repetition.
 
 

@@ -16,7 +16,7 @@ A similarityy formula is simply one that:
 * return something between when some words are in common
 
 ### TFIDF
-_NOTE: This section is included for background and rigor since it deals brefly with math formulas. However, it can be skipped for a general overview_
+_NOTE: This section is included for background and rigor since it deals briefly with math formulas. However, it can be skipped for a general overview_
 
 Similarity scores are tremendously useful.
 Indeed, we rely on similarity scores with every internet search.

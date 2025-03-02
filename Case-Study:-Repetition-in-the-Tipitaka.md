@@ -16,13 +16,14 @@ A similarityy formula is simply one that:
 * return something between when some words are in common
 
 ### TFIDF
-_NOTE: This section deals math formulas that can be skipped for a general overview_
+_NOTE: This section is included for background and rigor since it deals brefly with math formulas. However, it can be skipped for a general overview_
 
 Similarity scores are tremendously useful.
 Indeed, we rely on similarity scores with every internet search.
 And because they are so useful, there are many ways to compute similarity scores.
 Artificial Intelligence (AI) can be used to compute similarity scores.
-But there are advantages to choosing a simple and reliable formula for calculating similarity.
+But AI is complex and undertain.
+Fortunately, there are much simpler and more reliable ways to formalize similarity. 
 
 In this libray, we rely on a modified TFIDF (term-frequency/inverse-document-frequency) formula.
 The Term-Frequency/Inverse-Document-Frequency formula used in this work is different than the standard formulas described in 

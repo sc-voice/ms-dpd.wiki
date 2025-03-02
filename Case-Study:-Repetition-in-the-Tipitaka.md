@@ -16,7 +16,7 @@ A similarityy formula is simply one that:
 * return something between when some words are in common
 
 ### TFIDF
-_NOTE: This section is included for background and rigor since it deals briefly with math formulas. However, it can be skipped for a general overview_
+_NOTE: This section is included for background and rigor since it deals briefly with math formulas. However, it can be skipped for a general understanding.
 
 Similarity scores are tremendously useful.
 Indeed, we rely on similarity scores with every internet search.
@@ -49,7 +49,7 @@ Following is the amended IDF formula used as the default for this library.
 ```
 
 ### TFIDF Similarity
-With the normalized and tunable IDF formula, we can now generate TFIDF word vectors to calculate the similarity of two documents in a corpus.
+With the normalized and tunable IDF formula, we can now generate TFIDF [word vectors](https://github.com/sc-voice/ms-dpd/wiki/Case-Study:-Word-Vectors) to calculate the similarity of two documents in a corpus.
 (see [cosine similarity comparison](https://en.wikipedia.org/wiki/Cosine_similarity)).
 Cosine similarity generates numbers in the interval [-1,1].
 However, since the TFIDF vectors are all positive, the _actual_ range of similarity scores is the interval [0,1].
@@ -177,7 +177,7 @@ Unfortunately, there are many contemporary translations that do not use the Sutt
 
 Although it is certainly possible to manually align legacy translations, the similarity analysis described above can be quite helpful, especially in cases where legacy translations do not have the same number of lines as the segment.
 Legacy translations are often grouped by paragraphs instead of text segments.
-For example, Dr. Môhan Wijayaratna's translation of MN8 consists of 67 lines, while the SuttaCentral Pali text for MN8 consists of 170 text segments.
+For example, [Dr. Môhan Wijayaratna's translation](https://github.com/sc-voice/ms-dpd/wiki/Case-Study:-Aligning-M%C3%B4han-Wijayaratna-FR-translations) of MN8 consists of 67 lines, while the SuttaCentral Pali text for MN8 consists of 170 text segments.
 
 Consider the following paragraph:
 

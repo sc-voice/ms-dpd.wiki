@@ -5,7 +5,8 @@ In the following aligned segment of a document, the alignment is given by "MN8:1
 
 > _**MN8:1.1**_ Evaṁ me sutaṁ—
 
-Alignment is a key innovation because it is fine-grained enough to reveal the structure of a document as wells as its rhythmic repetition of key phrases.  Structure is revealed in the "text segment identifier" (e.g., "mn8:1.1") with its numerical hierarchy (i.e., "1.1"). Repetition is revealed by isolating repeated text each in its own text segment.
+Alignment is a key innovation because it is fine-grained enough to reveal the structure of a document as wells as its [rhythmic repetition](https://github.com/sc-voice/ms-dpd/wiki/Case-Study:-Repetition-in-the-Tipitaka) of key phrases.  
+Structure is revealed in the "text segment identifier" (e.g., "mn8:1.1") with its numerical hierarchy (i.e., "1.1"). Repetition is revealed by isolating repeated text each in its own text segment.
 
 > [MN8:4.2](https://suttacentral.net/mn8/pli/ms#mn8:4.2): Tassa evamassa:  
 > [MN8:5.2](https://suttacentral.net/mn8/pli/ms#mn8:5.2): Tassa evamassa:  

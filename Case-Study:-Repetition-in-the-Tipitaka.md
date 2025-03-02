@@ -150,5 +150,51 @@ Specifically, we have two larger parent groups, each having three segments:
 * Parent group #2 comprises {9:mn9:3.4, 10:mn8:3.5, 11:mn4:3.6}
 
 Indeed, by the time we get to MN8:4.4, we will see three (3) levels of repetition.
+And we need to introduce more terminology to discuss them further.
+
+For convenience, we will refer to repeated blocks of lines as "stanzas" since they comprise adjacent elements. 
+Unlike groups of repeated text segments (e.g., G6.9) that are scattered throughout a document, all the lines of a stanza are contiguous.
+
+Given that repetition can be hierarchical, stanzas can enclose other stanzas.
+In particular, each segment in a sutta belongs to one _root stanza_.
+
+| Segment | Root Stanza | Group
+| :---- | :----
+| 1: mn8:0.1 | mn8:0.1 | G1
+| 2: mn8:0.2 | mn8:0.2 | G2
+| ... | ...
+| 6: mn8:3.1 | mn8:3.1, mn8:3.2, mn8:3.2 | G6.9
+| 7: mn8:3.2 | mn8:3.1, mn8:3.2, mn8:3.2 | G7.10
+| 8: mn8:3.3 | mn8:3.1, mn8:3.2, mn8:3.2 | G8.11
+
+We now have enough terminology to discuss how analyzing similarity, repetition groups 
+and repeating stanzas can be of use.
+
+### Sutta Alignment
+The segment numbering system of SuttaCentral provides a wonderful structure for referencing and comparing the Tipitaka root texts with their contemporary translations.
+Unfortunately, there are many contemporary translations that do not use the SuttaCentral number system and it is therefore difficult to directly compare these legacy translations with translations aligned to the SuttaCentral segment numbering system.
+
+Although it is certainly possible to manually align legacy translations, the similarity analysis described above can be quite helpful, especially in cases where legacy translations do not have the same number of lines as the segment.
+Legacy translations are often grouped by paragraphs instead of text segments.
+For example, Dr. Môhan Wijayaratna's translation of MN8 consists of 67 lines, while the SuttaCentral Pali text for MN8 consists of 170 text segments.
+
+Consider the following paragraph:
+
+> « Vénéré, si toutes ces opinions diverses concernant la théorie du Soi ou concernant la théorie du monde se produisent chez les gens, sont-elles éliminées tout au début chez un bhikkhu lorsqu’il réfléchit correctement ? Ainsi, y a-t-il un abandon de ces opinions ? »
+
+Using similarity analysis, we can see that the above paragraph is similar to 
+
+> [MN8:3.1](https://suttacentral.net/mn8/pli/ms#mn8:3.1): “yā imā, bhante, anekavihitā diṭṭhiyo loke uppajjanti—  
+> [MN8:3.2](https://suttacentral.net/mn8/pli/ms#mn8:3.2): attavādapaṭisaṁyuttā vā lokavādapaṭisaṁyuttā vā—    
+> [MN8:3.3](https://suttacentral.net/mn8/pli/ms#mn8:3.3): ādimeva nu kho, bhante, bhikkhuno manasikaroto evametāsaṁ diṭṭhīnaṁ pahānaṁ hoti, evametāsaṁ diṭṭhīnaṁ paṭinissaggo hotī”ti?  
+
+Although this is promising, we also notice that because of repetition, the paragraph is _also similar_ to the Buddha's response to Cunda's question:
+
+> [MN8:3.4](https://suttacentral.net/mn8/pli/ms#mn8:3.4): “Yā imā, cunda, anekavihitā diṭṭhiyo loke uppajjanti—  
+
+To resolve the ambiguity introduced by repetition, we make use of root stanzas detected as described above.
+Fortunately, paragraphs themselves often serve the same purpose as a stanza of text segments.
+Paragraphs are semantic units and the Buddha's repetitions are _also semantic_.
+And because the Buddha's repetitions are so consistent and rhythmic, they allow us to align legacy translations to the Pali Tipitaka of SuttaCentral.
 
 

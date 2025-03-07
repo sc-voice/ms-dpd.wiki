@@ -149,15 +149,15 @@ The first level of repetition consists of groups of repeating segments.
 The second level of repetition consists of similar blocks of adjacent segments.
 For convenience, we refer to a block of adjacent segments as "stanzas".
 
-| segment | similarity group | stanza
-| --- | --- | ---
-| 1 (mn8:1.1) Evaṁ me sutaṁ | 1 | 1 
-| 6 (mn8:3.1) “yā imā, bhante,... | G6.9 (head) | 6,7,8
-| 7 (mn8:3.2) attavādapaṭisaṁyuttā... | G7.10 | 6,7,8
-| 8 (mn8:3.3) ādimeva nu kho... | G8.11 | 6,7,8
-| 9 (mn8:3.4) “Yā imā, cunda,... | G6.9 (head) | 9,10,11
-| 10 (mn8:3.5) attavādapaṭisaṁyuttā... | G7.10 | 9,10,11
-| 11 (mn8:3.6) yattha cetā diṭṭhiyo... | G8.11 | 9,10,11
+| segment | similarity group | stanza | extent
+| --- | --- | --- | ---
+| 1 (mn8:1.1) Evaṁ me sutaṁ | 1 | 1 | [1,1]
+| 6 (mn8:3.1) “yā imā, bhante,... | G6.9 (head) | 6,7,8 | [6,10]
+| 7 (mn8:3.2) attavādapaṭisaṁyuttā... | G7.10 | 6,7,8 | [6,10]
+| 8 (mn8:3.3) ādimeva nu kho... | G8.11 | 6,7,8 | [6,10]
+| 9 (mn8:3.4) “Yā imā, cunda,... | G6.9 (head) | 9,10,11 | [9,13]
+| 10 (mn8:3.5) attavādapaṭisaṁyuttā... | G7.10 | 9,10,11 | [9,13]
+| 11 (mn8:3.6) yattha cetā diṭṭhiyo... | G8.11 | 9,10,11 | [9,13]
 
 By detecting similarity, we can identify groups of repeating segments that follow a certain template.
 By identifying groups of repeating segments, we can infer the existence of stanzas, which can also repeat
@@ -167,7 +167,7 @@ In summary, stanzas are defined by repetition.
 
 * An unrepeated segment is a one segment stanza (e.g., "Evaṁ me sutaṁ")
 * Repeating segments defined stanzas that start with the segment repetition (e.g., [mn8:3.1..mn8:3.3])
-* If groups of repeating segments overlap, stanzas are determined by the head group. (e.g., mn8:3.1 is the head repetition)
+* If groups of repeating segments overlap, stanzas are determined by the head group. The overlapped stanzas contribute to the _extent_ of the head group, which has an overlap of +2.
 
 We now have enough terminology to discuss how analyzing similarity, repetition groups 
 and repeating stanzas can be of use.

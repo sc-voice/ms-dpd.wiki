@@ -135,38 +135,39 @@ There is more to consider because suttas such as MN8 use repetition _hierarchica
 
 We previously discovered and named the following three groups:
 
-* G6.9 mn8:3.1… (0.857)
-* G7.10 mn8:3.2… (1.000)
-* G8.11 mn8:3.3… (0.431)
+* G6.9 mn8:3.1… (0.857) _head of overlapping groups_
+* G7.10 mn8:3.2… (1.000) _overlapping group_
+* G8.11 mn8:3.3… (0.431) _overlapping group_
 
 Looking at the three groups together, we notice that they _overlap_.
 At first this seems wrong to have groups of repetitions overlap.
 What is going on?
 
 Overlapping groups are an indication of _hierarchical repetition_.
-Here we have two levels of repetition.
-Specifically, we have two larger parent groups, each having three segments:
+Here we have two levels of repetition. 
+The first level of repetition consists of groups of repeating segments.
+The second level of repetition consists of similar blocks of adjacent segments.
+For convenience, we refer to a block of adjacent segments as "stanzas".
 
-* Parent group #1 comprises {6:mn8:3.1, 7:mn8:3.2, 8:mn8:3.3}
-* Parent group #2 comprises {9:mn9:3.4, 10:mn8:3.5, 11:mn4:3.6}
+| segment | similarity group | stanza
+| --- | --- | ---
+| 6 (mn8:3.1) | 6,9 | 6,7,8
+| 7 (mn8:3.2) | 7,10 | 6,7,8
+| 8 (mn8:3.3) | 8,11 | 6,7,8
+| 9 (mn8:3.4) | 6,9 | 9,10,11
+| 10 (mn8:3.5) | 7,10 | 9,10,11
+| 11 (mn8:3.6) | 8,11 | 9,10,11
 
-Indeed, by the time we get to MN8:4.4, we will see three (3) levels of repetition.
-And we need to introduce more terminology to discuss them further.
+By detecting similarity, we can identify groups of repeating segments that follow a certain template.
+By identifying groups of repeating segments, we can infer the existence of stanzas, which can also repeat
+following their own template.
 
-For convenience, we will refer to repeated blocks of lines as "stanzas" since they comprise adjacent elements. 
-Unlike groups of repeated text segments (e.g., G6.9) that are scattered throughout a document, all the lines of a stanza are contiguous.
+#### Stanzas
+Stanzas are defined by repetition.
 
-Given that repetition can be hierarchical, stanzas can enclose other stanzas.
-In particular, each segment in a sutta belongs to one _root stanza_.
-
-| Segment | Root Stanza | Group
-| :---- | :----
-| 1: mn8:0.1 | mn8:0.1 | G1
-| 2: mn8:0.2 | mn8:0.2 | G2
-| ... | ...
-| 6: mn8:3.1 | mn8:3.1, mn8:3.2, mn8:3.2 | G6.9
-| 7: mn8:3.2 | mn8:3.1, mn8:3.2, mn8:3.2 | G7.10
-| 8: mn8:3.3 | mn8:3.1, mn8:3.2, mn8:3.2 | G8.11
+* A unrepeated segment is a one segment stanza (e.g., "Evaṁ me sutaṁ")
+* Repeating segments defined stanzas that start with the segment repetition (e.g., [mn8:3.1..mn8:3.3])
+* If groups of repeating segments overlap, stanzas are determined by the head group. (e.g., mn8:3.1 is the head repetition)
 
 We now have enough terminology to discuss how analyzing similarity, repetition groups 
 and repeating stanzas can be of use.

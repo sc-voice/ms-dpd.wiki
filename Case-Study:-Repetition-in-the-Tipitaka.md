@@ -151,19 +151,19 @@ For convenience, we refer to a block of adjacent segments as "stanzas".
 
 | segment | similarity group | stanza
 | --- | --- | ---
-| 6 (mn8:3.1) | 6,9 | 6,7,8
-| 7 (mn8:3.2) | 7,10 | 6,7,8
-| 8 (mn8:3.3) | 8,11 | 6,7,8
-| 9 (mn8:3.4) | 6,9 | 9,10,11
-| 10 (mn8:3.5) | 7,10 | 9,10,11
-| 11 (mn8:3.6) | 8,11 | 9,10,11
+| 1 (mn8:1.1) Evaṁ me sutaṁ | 1 | 1 
+| 6 (mn8:3.1) “yā imā, bhante,... | 6,9 | 6,7,8
+| 7 (mn8:3.2) attavādapaṭisaṁyuttā... | 7,10 | 6,7,8
+| 8 (mn8:3.3) ādimeva nu kho... | 8,11 | 6,7,8
+| 9 (mn8:3.4) “Yā imā, cunda,... | 6,9 | 9,10,11
+| 10 (mn8:3.5) attavādapaṭisaṁyuttā... | 7,10 | 9,10,11
+| 11 (mn8:3.6) yattha cetā diṭṭhiyo... | 8,11 | 9,10,11
 
 By detecting similarity, we can identify groups of repeating segments that follow a certain template.
 By identifying groups of repeating segments, we can infer the existence of stanzas, which can also repeat
 following their own template.
 
-#### Stanzas
-Stanzas are defined by repetition.
+In summary, stanzas are defined by repetition.
 
 * A unrepeated segment is a one segment stanza (e.g., "Evaṁ me sutaṁ")
 * Repeating segments defined stanzas that start with the segment repetition (e.g., [mn8:3.1..mn8:3.3])

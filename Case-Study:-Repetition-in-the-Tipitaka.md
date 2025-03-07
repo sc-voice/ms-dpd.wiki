@@ -194,9 +194,9 @@ Although this is promising, we also notice that because of repetition, the parag
 
 > [MN8:3.4](https://suttacentral.net/mn8/pli/ms#mn8:3.4): “Yā imā, cunda, anekavihitā diṭṭhiyo loke uppajjanti—  
 
-To resolve the ambiguity introduced by repetition, we make use of root stanzas detected as described above.
+To resolve the ambiguity introduced by repetition, we make use of stanzas detected as described above.
 Fortunately, paragraphs themselves often serve the same purpose as a stanza of text segments.
 Paragraphs are semantic units and the Buddha's repetitions are _also semantic_.
-And because the Buddha's repetitions are so consistent and rhythmic, they allow us to align legacy translations to the Pali Tipitaka of SuttaCentral.
+And because the Buddha's repetitions are so consistent and rhythmic, they allow us to align legacy paragraphs to stanzas of the Pali Tipitaka of SuttaCentral.
 
 

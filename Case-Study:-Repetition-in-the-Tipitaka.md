@@ -71,7 +71,7 @@ The TFIDF similarity score for a complete mismatch is 0. For example, the two fo
 > [MN8:4.2](https://suttacentral.net/mn8/pli/ms#mn8:4.2): Tassa evamassa:    
 > [MN8:4.3](https://suttacentral.net/mn8/pli/ms#mn8:4.3): ‘sallekhena viharāmī’ti.    
 
-#### Simlarity Partial match
+#### Similarity Partial match
 The similarity score for similar but slightly different text is between 0 and 1.
 This is where the _idfWeight_ comes into play because we want to identify texts that share a common template.
 In the following case, the TFIDF similarity score is 0.857 since there is only a single word different:
@@ -131,7 +131,7 @@ This algorithm can be adjusted as needed for studying any document in the Tipita
 However, there is even more to consider beyond simple repetition.
 There is more to consider because suttas such as MN8 use repetition _hierarchically_.
 
-### Overlapping groups
+### Stanzas and Overlapping groups
 
 We previously discovered and named the following three groups:
 

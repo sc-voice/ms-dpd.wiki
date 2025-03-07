@@ -165,7 +165,7 @@ following their own template.
 
 In summary, stanzas are defined by repetition.
 
-* A unrepeated segment is a one segment stanza (e.g., "Evaṁ me sutaṁ")
+* An unrepeated segment is a one segment stanza (e.g., "Evaṁ me sutaṁ")
 * Repeating segments defined stanzas that start with the segment repetition (e.g., [mn8:3.1..mn8:3.3])
 * If groups of repeating segments overlap, stanzas are determined by the head group. (e.g., mn8:3.1 is the head repetition)
 
